@@ -24,7 +24,7 @@ The first commit establishes the native Kotlin + Jetpack Compose application ske
 
 Open the repository as a Gradle project. Use JDK 17 or newer and install Android SDK 36. Then sync and run the `:app` configuration on a device or emulator.
 
-The Gradle wrapper will be added with the first local Android Studio validation pass.
+The Gradle 9.3.1 wrapper is included. The first Android Studio sync/build on the target device is still pending.
 
 ## Research notes
 
