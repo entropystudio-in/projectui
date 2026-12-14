@@ -237,12 +237,12 @@ private fun ControlCentre(onClose: () -> Unit) {
                 }
                 Text("Quick controls are a visual prototype. Device settings will be connected through supported Android APIs.", color = Muted, fontSize = 13.sp)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    ControlTile("Wi-Fi", "Settings shortcut")
-                    ControlTile("Bluetooth", "Settings shortcut")
+                    ControlTile("Wi-Fi", "Settings shortcut", Modifier.weight(1f))
+                    ControlTile("Bluetooth", "Settings shortcut", Modifier.weight(1f))
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    ControlTile("Do Not Disturb", "Settings shortcut")
-                    ControlTile("Display", "Settings shortcut")
+                    ControlTile("Do Not Disturb", "Settings shortcut", Modifier.weight(1f))
+                    ControlTile("Display", "Settings shortcut", Modifier.weight(1f))
                 }
             }
         }
@@ -250,9 +250,9 @@ private fun ControlCentre(onClose: () -> Unit) {
 }
 
 @Composable
-private fun ControlTile(title: String, detail: String) {
+private fun ControlTile(title: String, detail: String, modifier: Modifier = Modifier) {
     Surface(
-        modifier = Modifier.weight(1f),
+        modifier = modifier,
         color = Panel,
         shape = RoundedCornerShape(18.dp)
     ) {
