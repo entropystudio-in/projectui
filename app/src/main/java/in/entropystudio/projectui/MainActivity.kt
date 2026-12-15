@@ -1,4 +1,4 @@
-package in.entropystudio.projectui
+package com.entropystudio.projectui
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
