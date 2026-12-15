@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.entropystudio.projectui"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "in.entropystudio.projectui"
